@@ -4,7 +4,6 @@ On macOS, windows and dialogs by default show a "zoom in" animation when you ope
 
     from PyQt5.QtCore import QEvent, QObject
     
-    
     def disable_window_animations_mac(window):
         # We need to access `.winId()` below. This method has an unwanted (and not
         # very well-documented) side effect: Calling it before the window is shown
