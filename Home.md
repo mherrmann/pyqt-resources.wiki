@@ -30,11 +30,18 @@ There is no single good cross-platform technology for automatic updates. If you 
 * [fpm](https://github.com/jordansissel/fpm) for creating packages for the update managers of the various Linux distributions. For instance, you can use it to create a .deb file for Debian/Ubuntu, or .pkg.tar.xz for Arch Linux.
 
 ### Code signing
-Most OSs require application binaries to be code signed to verify that they were not tampered with. For instance, on Windows 10, users get a message similar to the following if you don't sign your app:
+Most OSs require application binaries to be code signed to verify that they were not tampered with. For instance, on Windows 10, your users will get a message similar to the following if you don't sign your app:
 
 ![](https://www.howtogeek.com/wp-content/uploads/2012/09/image47.png)
 
-On *Windows*, the cheapest option seem to be the Class 2 certificates from [StartSSL](https://www.startssl.com/). They give you a `.pfx` file. You then basically run Windows' `signtool.exe` with this `.pfx` file for each of the executable files in your application. Here is a Python snippet that lets you do this.
+On *Windows*, the cheapest option seem to be the Class 2 certificates from [StartSSL](https://www.startssl.com/). They give you a `.pfx` file. You then basically run Windows' `signtool.exe` with this `.pfx` file for each of the executable files in your application. You can find a Python snippet for performing the necessary steps [here](https://github.com/mherrmann/pyqt-resources/blob/master/snippets/codesigning_windows.py).
+
+On *Mac*, you get the certificate from Apple, by joining their Developer program. It's EUR 99 per year. You then use this command to sign your `.app` / `.dmg` files:
+
+    codesign --deep --verbose -s "Developer ID Application: Michael Herrmann" target/fman.app
+    codesign --verbose -s "Developer ID Application: Michael Herrmann" target/fman.dmg
+
+On *Linux*, you normally use a GPG key to sign your apps.
 
 ### Fine tuning
 
