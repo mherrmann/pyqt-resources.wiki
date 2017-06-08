@@ -23,3 +23,5 @@ Other options:
 * pyqtdeploy involves a Qt-based build process. Its GUI helper crashed when I tried to set up the (comprehensive) configuration.
 
 ### Fine tuning
+
+* [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
