@@ -23,7 +23,7 @@ Other options:
 * [pyqtdeploy](https://riverbankcomputing.com/software/pyqtdeploy/) involves a Qt-based build process. Its GUI helper crashed when I tried to set up the (comprehensive) configuration.
 
 ### Automatic updates
-There is no single good cross-platform technology for automatic updates. If you want your app to be able to auto-update itself, you need to pick a different technology for each OS. There is one library called [Esky](https://github.com/cloudmatrix/esky) for auto-updating Python applications. But it doesn't work well and is unmaintained. I recommend:
+There is no single good cross-platform technology for automatic updates. If you want your app to be able to auto-update itself, you need to pick a different technology for each OS. There is one library called [Esky](https://github.com/cloudmatrix/esky) for auto-updating Python applications across OSs. But it doesn't work well and is unmaintained. I recommend:
 
 * [Sparkle](https://sparkle-project.org/) on Mac. Useful snippet for interfacing with it from Python [here](https://fman.io/blog/codesigning-and-automatic-updates-for-pyqt-apps/#sparkle-for-pyqt-apps).
 * [Google Omaha](https://fman.io/blog/google-omaha-tutorial/) on Windows
