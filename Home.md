@@ -46,3 +46,4 @@ On *Linux*, you normally use a GPG key to sign your apps.
 ### Fine tuning
 
 * [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
+* [Make launching your app when it's already open bring it to the foreground on Mac](https://github.com/fman-users/fman/issues/4)
