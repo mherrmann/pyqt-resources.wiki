@@ -29,6 +29,13 @@ There is no single good cross-platform technology for automatic updates. If you 
 * [Google Omaha](https://fman.io/blog/google-omaha-tutorial/) on Windows
 * [fpm](https://github.com/jordansissel/fpm) for creating packages for the update managers of the various Linux distributions. For instance, you can use it to create a .deb file for Debian/Ubuntu, or .pkg.tar.xz for Arch Linux.
 
+### Code signing
+Most OSs require application binaries to be code signed to verify that they were not tampered with. For instance, on Windows 10, users get a message similar to the following if you don't sign your app:
+
+![](https://www.howtogeek.com/wp-content/uploads/2012/09/image47.png)
+
+On *Windows*, the cheapest option seem to be the Class 2 certificates from [StartSSL](https://www.startssl.com/). They give you a `.pfx` file. You then basically run Windows' `signtool.exe` with this `.pfx` file for each of the executable files in your application. Here is a Python snippet that lets you do this.
+
 ### Fine tuning
 
 * [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
