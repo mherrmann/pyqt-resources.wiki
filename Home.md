@@ -17,10 +17,17 @@ There are several frameworks for turning Python code into standalone application
 
 Other options:
 
-* bbfreeze does not support Python 3 and is unmaintained.
-* py2app is "not moving forward" because the author lacks the time.
-* cx_Freeze was last updated 18 months ago.
-* pyqtdeploy involves a Qt-based build process. Its GUI helper crashed when I tried to set up the (comprehensive) configuration.
+* [bbfreeze](https://pypi.python.org/pypi/bbfreeze/) does not support Python 3 and [is unmaintained](https://github.com/schmir/bbfreeze).
+* [py2app](https://pythonhosted.org/py2app/) is "not moving forward" because the author [lacks the time](https://bitbucket.org/ronaldoussoren/py2app/issues/203/will-you-accept-my-pull-request).
+* [cx_Freeze](http://cx-freeze.sourceforge.net/) has long periods without updates.
+* [pyqtdeploy](https://riverbankcomputing.com/software/pyqtdeploy/) involves a Qt-based build process. Its GUI helper crashed when I tried to set up the (comprehensive) configuration.
+
+### Automatic updates
+There is no single good cross-platform technology for automatic updates. If you want your app to be able to auto-update itself, you need to pick a different technology for each OS. There is one library called [Esky](https://github.com/cloudmatrix/esky) for auto-updating Python applications. But it doesn't work well and is unmaintained. I recommend:
+
+* [Sparkle](https://sparkle-project.org/) on Mac. Useful snippet for interfacing with it from Python [here](https://fman.io/blog/codesigning-and-automatic-updates-for-pyqt-apps/#sparkle-for-pyqt-apps).
+* [Google Omaha](https://fman.io/blog/google-omaha-tutorial/) on Windows
+* [fpm](https://github.com/jordansissel/fpm) for creating packages for the update managers of the various Linux distributions. For instance, you can use it to create a .deb file for Debian/Ubuntu, or .pkg.tar.xz for Arch Linux.
 
 ### Fine tuning
 
