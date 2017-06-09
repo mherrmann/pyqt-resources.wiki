@@ -1,6 +1,6 @@
 # Welcome to the PyQt Resources Wiki
 
-This Wiki is for you if you want to develop cross-platform (Windows/Mac/Linux) applications with PyQt. It summarises things I had to learn the hard way while developing my file manager, [fman](https://fman.io).
+This Wiki is for you if you want to develop cross-platform (Windows/Mac/Linux) applications with PyQt. It summarises things I had to learn the hard way while developing my file manager, [fman](https://fman.io?s=gp).
 
 ## Basics
 
@@ -25,8 +25,8 @@ Other options:
 ### Automatic updates
 There is no single good cross-platform technology for automatic updates. If you want your app to be able to auto-update itself, you need to pick a different technology for each OS. There is one library called [Esky](https://github.com/cloudmatrix/esky) for auto-updating Python applications across OSs. But it doesn't work well and is unmaintained. I recommend:
 
-* [Sparkle](https://sparkle-project.org/) on Mac. Useful snippet for interfacing with it from Python [here](https://fman.io/blog/codesigning-and-automatic-updates-for-pyqt-apps/#sparkle-for-pyqt-apps).
-* [Google Omaha](https://fman.io/blog/google-omaha-tutorial/) on Windows
+* [Sparkle](https://sparkle-project.org/) on Mac. Useful snippet for interfacing with it from Python [here](https://fman.io/blog/codesigning-and-automatic-updates-for-pyqt-apps/?s=gp#sparkle-for-pyqt-apps).
+* [Google Omaha](https://fman.io/blog/google-omaha-tutorial/?s=gp) on Windows
 * [fpm](https://github.com/jordansissel/fpm) for creating packages for the update managers of the various Linux distributions. For instance, you can use it to create a .deb file for Debian/Ubuntu, or .pkg.tar.xz for Arch Linux.
 
 ### Code signing
