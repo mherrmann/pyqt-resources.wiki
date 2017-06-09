@@ -1,0 +1,1 @@
+Sponsored by [fman](https://fman.io?s=gp), PyQt-based file manager for power users.
