@@ -52,3 +52,4 @@ Most OSs require application binaries to be code signed to verify that they were
 
 * [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
 * [Make launching your app when it's already open bring it to the foreground on Mac](https://github.com/fman-users/fman/issues/4)
+* [Gracefully handle Ctrl+C](https://stackoverflow.com/a/37229299/1839209)
