@@ -25,6 +25,7 @@ Other options:
 * [bbfreeze](https://pypi.python.org/pypi/bbfreeze/) does not support Python 3 and [is unmaintained](https://github.com/schmir/bbfreeze).
 * [py2app](https://pythonhosted.org/py2app/) is "not moving forward" because the author [lacks the time](https://bitbucket.org/ronaldoussoren/py2app/issues/203/will-you-accept-my-pull-request).
 * [cx_Freeze](http://cx-freeze.sourceforge.net/) has long periods without updates.
+* [py2exe](http://www.py2exe.org/) is Windows-only and [does not support Python >= 3.5](https://stackoverflow.com/questions/32963057/is-there-a-py2exe-version-thats-compatible-with-python-3-5).
 * [pyqtdeploy](https://riverbankcomputing.com/software/pyqtdeploy/) involves a Qt-based build process. Its GUI helper crashed when I tried to set up the (comprehensive) configuration.
 
 ### Automatic updates
