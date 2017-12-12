@@ -13,7 +13,7 @@ Don't use the latest and greatest as Qt has a reputation for having unstable .0 
 I'm not a lawyer so take this with a grain of salt. Qt is licensed under the LGPL which lets you use it as a library. PyQt on the other hand is licensed under the GPL. If you are developing a commercial app, you thus need to purchase a commercial license for PyQt, but can use Qt (without having to pay) under the LGPL. My PyQt license costs £350 - per year. It was not clear to me from PyQt's purchasing page that you have to pay every year. Oh well.
 
 ### Building for multiple OSs
-I develop fman on a late 2014 MacBook Pro. To build and test for the other OSs, I use virtual machines. I have a Windows 7 VM and a Ubuntu 12 VM. When I release a new version, I first build on macOS. If all is well there, I launch the Win 7 VM and kick off the release there. If all is well, I kick off the release in the Ubuntu VM. The Ubuntu VM builds for all Linux distros (at least right now).
+I develop fman on a 2017 Dell XPS running Ubuntu 16.04. To build and test for the other OSs, I use virtual machines and Docker images. I have a Windows 7 VM and a macOS VM. When I release a new version, I first build in an Arch Docker Image. If all is well there, I release on a Ubuntu 12 Docker image. Then, I launch the Win 7 VM and kick off the release there. Finally, I usually build in the macOS VM. You can see a video of this entire process [here](https://youtu.be/uhIj9B2At28).
 
 **Hint for Linux:** Build your app on the earliest version of the distro you wish to support. That's why I'm using Ubuntu 12 and not (eg.) 16. The reason is that apps built on 12 are likely to work on 16, but not the other way around.
 
