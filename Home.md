@@ -49,6 +49,9 @@ Most OSs require application binaries to be code signed to verify that they were
 
 **Linux**: You normally use a GPG key to sign your apps.
 
+### Browsing Qt's source code
+When working with (Py)Qt for a while, it's not unlikely you'll want to read its source code to figure out how something is implemented (or why it isn't working as you expect). The easiest way to do this is to download the source release of Qt, extract it and then open the _entire_ folder with Sublime Text (in fman you can do this by pressing F4 on the folder with the sources). Then, you can use Sublime Text's `Ctrl/Cmd+P` to very quickly jump to the definition of a class. For instance, to open the source code for QLineEdit, type `qlineedit.cpp` into Sublime Text.
+
 ### Fine tuning
 
 * [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
