@@ -57,3 +57,4 @@ When working with (Py)Qt for a while, it's not unlikely you'll want to read its 
 * [[Disabling window animations on Mac|Disabling-window-animations-on-Mac]]
 * [Make launching your app when it's already open bring it to the foreground on Mac](https://github.com/fman-users/fman/issues/4)
 * [Gracefully handle Ctrl+C](https://stackoverflow.com/a/37229299/1839209)
+* [Get full tracebacks](https://fman.io/blog/pyqt-excepthook/)
