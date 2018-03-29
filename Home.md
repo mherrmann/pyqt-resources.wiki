@@ -2,7 +2,7 @@
 
 This Wiki is for you if you want to develop cross-platform (Windows/Mac/Linux) applications with PyQt. It summarises things I had to learn the hard way while developing my file manager, [fman](https://fman.io?s=gp).
 
-## Important update
+## Important update!
 Since the original creation of this Wiki, I have open sourced my solutions to much of the issues below in one cohesive framework. It saves you literally months of development work. [Check it out!](https://github.com/mherrmann/fbs)
 
 ## Basics
